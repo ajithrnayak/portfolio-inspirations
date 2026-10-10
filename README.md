@@ -64,6 +64,7 @@ A few of the great portfolio websites I've found on the internet when looking fo
 + Isabel Moranta - https://isabelmoranta.com
 + Camille Mormal - https://camillemormal.com
 + Amit Das - https://www.godgeez.com
++ Christoph Rauscher - https://christophrauscher.de
 
 ## Studio/Agency
 + Bruvvv - https://www.bruvvv.com 
