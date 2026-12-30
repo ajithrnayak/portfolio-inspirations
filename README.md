@@ -38,6 +38,7 @@ A few of the great portfolio websites I've found on the internet when looking fo
 + Monica Dinculescu - https://meowni.ca
 + Ryan Mulligan - https://ryanmulligan.dev
 + Parish Khan - https://parish.cv
++ Kartik Jain - https://jkartik.in
 
 ## Designers
 + Robb Owen - https://robbowen.digital
